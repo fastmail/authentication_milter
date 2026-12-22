@@ -5,7 +5,7 @@ Authentication-Results: test.module;
     spf=fail smtp.mailfrom=test@goestheweasel.com smtp.helo=bad.name.google.com;
     x-ptr=fail smtp.helo=bad.name.google.com policy.ptr=""
 Received-SPF: fail
-    (goestheweasel.com: Sender is not authorized by default to use 'test@goestheweasel.com' in 'mfrom' identity (mechanism '-all' matched))
+    (goestheweasel.com: Sender is not authorized by default to use 'test@goestheweasel.com' in 'mfrom' identity \(mechanism '-all' matched\))
     receiver=test.module;
     identity=mailfrom;
     envelope-from="test@goestheweasel.com";
