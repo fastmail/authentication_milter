@@ -7,7 +7,7 @@ use Mail::Milter::Authentication::Pragmas;
 # VERSION
 use base 'Mail::Milter::Authentication::Handler';
 use Mail::Milter::Authentication::Handler::SPF;
-use Mail::SPF;
+use Mail::SPF 3.20261105;
 
 sub default_config {
     return {

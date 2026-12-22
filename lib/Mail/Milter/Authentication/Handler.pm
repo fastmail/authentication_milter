@@ -12,7 +12,7 @@ use Fcntl qw{ O_RDONLY O_NOFOLLOW S_ISREG };
 use List::MoreUtils qw{ uniq };
 use Lock::File;
 use MIME::Base64;
-use Mail::SPF;
+use Mail::SPF 3.20261105;
 use Net::DNS::Resolver;
 use Net::IP;
 use Proc::ProcessTable;
