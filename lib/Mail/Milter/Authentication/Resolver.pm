@@ -3,7 +3,7 @@ use 5.20.0;
 use strict;
 use warnings;
 use Mail::Milter::Authentication::Pragmas;
-# ABSTRACT: DNS Recolver methods
+# ABSTRACT: DNS Resolver methods
 # VERSION
 use base 'Net::DNS::Resolver';
 use Domain::PublicSuffix;
