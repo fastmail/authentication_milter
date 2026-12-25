@@ -164,7 +164,7 @@ sub super_accept {
     return undef; ## no critic
 }
 
-=method I<accep_multi_portt()>
+=method I<accept_multi_port()>
 
 Patches to the Net::Server accept_multi_port method
 

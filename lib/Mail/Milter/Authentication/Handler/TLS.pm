@@ -20,7 +20,7 @@ sub grafana_rows {
 
 sub register_metrics {
     return {
-        'tls_connect_total' => 'The number of connections which were enctypted',
+        'tls_connect_total' => 'The number of connections which were encrypted',
     };
 }
 
